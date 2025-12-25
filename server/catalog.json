@@ -1,0 +1,62 @@
+[
+    {
+        "id": "el1",
+        "name": "FENDER SQUIER BULLET STRAT HT HSS BLK",
+        "img": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRPHZ5ZfSyzkSP9FmiCIXNYONDrqUhdZs2Xj9kKNI4H6yF9LrPFHyrB97vVBIlO8FY2eSecUDpy9PXLK6XozWZvBl4Hzuqd1w-lgv2yFUh3deXKtf__H9B1z5jo3hw2YdenU8OGePs&usqp=CAc",
+        "price": 13600
+    },
+    {
+        "id": "el2",
+        "name": "FENDER SQUIER AFFINITY",
+        "img": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQR3ITJ8zUlknVyUVhj_exybycrR88iwQ0JqUqI48gDn5HLeAzuLu6SGJNRl0GHQbU0HIKYkaTXMETnOGM3eWSrGtbPBBkfMWsiXyNoUUbxeY4xnSMGJp2FIW3UsThEm_bkwJE2eHgU&usqp=CAc",
+        "price": 23900
+    },
+    {
+        "id": "el3",
+        "name": "IBANEZ GIO GRG121DX-BKF BLACK FLAT",
+        "img": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRF5JyDT2xOlDOFzCeXoA-irXeo8X8ZQzRp46C5eULhhKROudRcwuqXKE-4sFIuLbcY8E-ZUkbrIj2uvuuZrBg6SfmZ9HdHVffseJQwKsfzrpGILnIsCYZ3BoNXUJkph43nF8XZ7A&usqp=CAc",
+        "price": 21600
+    },
+    {
+        "id": "el4",
+        "name": "EPIPHONE LES PAUL STUDIO LT EBONY",
+        "img": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSV7w2S-YFIqrIAdQwoan1Ijdsq04R8thYQLqkUhYuyHII_ksnuQ-By18tykxNesKNhbpGf-NOPHJzb85JVh9z1IQ7DVGk6MkmICKKKnXAjP2P5w2jWbCJoA0q0gwlNqeCu6l9cgWu9&usqp=CAc",
+        "price": 19900
+    },
+    {
+        "id": "el5",
+        "name": "FENDER SQUIER BULLET TREM HSS AWT",
+        "img": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQdNoIDeI_Rha7cPOzAs_bGMKd1fDN20-ykW6rM-CGSywwWPxXxR9NaqUbY2SlbVy3r8HmtrC3O3oMXhnPXsIlW0r_IVpmjDJVuqt8UTCGEPO9h8qqU7WXWnZ-uL8zYUTjXTzPnW9S_&usqp=CAc",
+        "price": 14500
+    },
+    {
+        "id": "el6",
+        "name": "FENDER SQUIER BULLET MUSTANG HH BLK",
+        "img": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSWLQp2rUOyPTZjV-b2O-u9WheIFLAKe9jJcAgEdNSxprY0Sn9eyprc7_cu6eMFpc9urxLallxja1RIZFiUjs22hu1hPhAHRrVIqCtvQg&usqp=CAc",
+        "price": 14600
+    },
+    {
+        "id": "el7",
+        "name": "FENDER SQUIER BULLET STRAT HT AWT",
+        "img": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRQJSaaG4EzkvIoSXX3lNLdWaujUYNXhiRxhQDqHln4eZrYNb_wVreSnxl-L4FbKD30C-h3RA8ZrPmVSD-40FOk04FCb7UEsArUwV2WgA&usqp=CAc",
+        "price": 13600
+    },
+    {
+        "id": "el8",
+        "name": "JACKSON JS22-7 DINKY SATIN BLACK",
+        "img": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQx0saTumQi23E2Wcx7ALnfoNcBJ3etZOGZ46omlIcUQ7LiX38FliGoDyBKoGa0EdkPTktWfqs_EEbvquqEEQ3FELqxcjrpvQG826BNacx-q3O-WxAOHoXepJGYaE9G&usqp=CAc",
+        "price": 28700
+    },
+    {
+        "id": "el9",
+        "name": "JACKSON JS11 DINKY OLYMPIC WHITE",
+        "img": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRRE8KxuJaqsuJ_AbmKWsPbhHjvVXn81Jp3mKqW9f7WxcnsFlLHGsCFG4MPFuitR9-YthjwjamrV8g-l_H8hi4EOIZpclzBoUsh2FmTQjtSa_3FWeW3E5pjVaaCNFo&usqp=CAc",
+        "price": 18100
+    },
+    {
+        "id": "el10",
+        "name": "YAMAHA PACIFICA 012 WH",
+        "img": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRFHXPxpmtEtNwkKdJnN5kFKz6TOXSz22mEaclLxiXEWKfSKKdv1v2qJsbDR685bVhjgJMTuNCddYEnuo79gG98M_MJYzDxA9owRZmnjQ&usqp=CAc",
+        "price": 15990
+    }
+]
